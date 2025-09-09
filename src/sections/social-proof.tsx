@@ -1,5 +1,3 @@
-import Image from "next/image";
-
 export default function SocialProof() {
   const stats = [
     {
@@ -24,42 +22,9 @@ export default function SocialProof() {
     },
   ];
 
-  const logos = [
-    { name: "Skymul", src: "/Images/skymul.png" },
-    { name: "DroneTech", src: "/Images/skymul.png" },
-    { name: "AeroSystems", src: "/Images/skymul.png" },
-    { name: "FlightCore", src: "/Images/skymul.png" },
-    { name: "DroneWorks", src: "/Images/skymul.png" },
-  ];
-
   return (
     <section className="py-16 bg-white border-b border-slate-100">
       <div className="max-w-6xl mx-auto px-6">
-        {/* Trust Indicators */}
-        <div className="text-center mb-12">
-          <p className="text-sm font-medium text-slate-600 uppercase tracking-wide mb-8">
-            Trusted by Industry Leaders
-          </p>
-
-          {/* Company Logos */}
-          <div className="flex justify-center items-center gap-12 flex-wrap mb-12 opacity-60 hover:opacity-100 transition-opacity duration-300">
-            {logos.map((logo, index) => (
-              <div
-                key={index}
-                className="grayscale hover:grayscale-0 transition-all duration-300"
-              >
-                <Image
-                  src={logo.src}
-                  alt={logo.name}
-                  width={100}
-                  height={60}
-                  className="object-contain h-12 w-auto"
-                />
-              </div>
-            ))}
-          </div>
-        </div>
-
         {/* Statistics */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
           {stats.map((stat, index) => (

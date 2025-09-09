@@ -1,5 +1,5 @@
 import React from "react";
-import { Plane, Truck, Factory, Camera, Wrench, Shield } from "lucide-react";
+import { Plane, Factory, Camera } from "lucide-react";
 
 const TargetIndustries = () => {
   const industries = [

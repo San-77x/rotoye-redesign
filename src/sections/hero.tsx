@@ -2,6 +2,14 @@ import { Button } from "@/components/ui/button";
 import Image from "next/image";
 
 export default function Hero() {
+  const logos = [
+    { name: "Skymul", src: "/Images/skymul.png" },
+    { name: "DroneTech", src: "/Images/skymul.png" },
+    { name: "AeroSystems", src: "/Images/skymul.png" },
+    { name: "FlightCore", src: "/Images/skymul.png" },
+    { name: "DroneWorks", src: "/Images/skymul.png" },
+  ];
+
   return (
     <section className="relative">
       <div className="relative max-w-6xl mx-auto px-6 py-32">
@@ -36,6 +44,27 @@ export default function Hero() {
             >
               Contact Us
             </Button>
+          </div>
+          <div className="text-center mt-22">
+            <p className="text-sm font-medium text-slate-600 uppercase tracking-wide mb-8">
+              Trusted by Industry Leaders
+            </p>
+            <div className="flex justify-center items-center gap-12 flex-wrap  opacity-60 hover:opacity-100 transition-opacity duration-300">
+              {logos.map((logo, index) => (
+                <div
+                  key={index}
+                  className="grayscale hover:grayscale-0 transition-all duration-300"
+                >
+                  <Image
+                    src={logo.src}
+                    alt={logo.name}
+                    width={100}
+                    height={60}
+                    className="object-contain h-12 w-auto"
+                  />
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </div>

@@ -75,8 +75,6 @@ export default function FAQ() {
             </a>
           </p>
         </div>
-
-        {/* FAQ Items */}
         <div className="space-y-4">
           {faqs.map((faq, index) => (
             <div

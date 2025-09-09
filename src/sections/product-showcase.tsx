@@ -5,17 +5,16 @@ export default function ProductShowcase() {
   return (
     <section className="py-20 bg-gradient-to-b from-white to-slate-50">
       <div className="max-w-6xl mx-auto px-6">
-        {/* Section Header */}
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold text-slate-900 mb-4">
             Professional-Grade Battery Solutions
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-            Power your drones with intelligent battery management systems trusted by industry professionals worldwide
+            Power your drones with intelligent battery management systems
+            trusted by industry professionals worldwide
           </p>
         </div>
 
-        {/* Main Product Showcase */}
         <div className="grid lg:grid-cols-2 gap-12 items-center mb-20">
           <div className="order-2 lg:order-1">
             <div className="inline-block bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium mb-4">
@@ -25,42 +24,83 @@ export default function ProductShowcase() {
               BatMon BMS
             </h3>
             <p className="text-lg text-slate-600 mb-6 leading-relaxed">
-              Revolutionary battery monitoring system with real-time analytics, predictive maintenance alerts, and seamless integration with your existing drone systems.
+              Revolutionary battery monitoring system with real-time analytics,
+              predictive maintenance alerts, and seamless integration with your
+              existing drone systems.
             </p>
 
-            {/* Key Features */}
             <ul className="space-y-3 mb-8">
               <li className="flex items-center gap-3">
                 <div className="w-5 h-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
-                  <svg className="w-3 h-3 text-green-600" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                  <svg
+                    className="w-3 h-3 text-green-600"
+                    fill="currentColor"
+                    viewBox="0 0 20 20"
+                  >
+                    <path
+                      fillRule="evenodd"
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                      clipRule="evenodd"
+                    />
                   </svg>
                 </div>
-                <span className="text-slate-700">Real-time battery health monitoring</span>
+                <span className="text-slate-700">
+                  Real-time battery health monitoring
+                </span>
               </li>
               <li className="flex items-center gap-3">
                 <div className="w-5 h-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
-                  <svg className="w-3 h-3 text-green-600" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                  <svg
+                    className="w-3 h-3 text-green-600"
+                    fill="currentColor"
+                    viewBox="0 0 20 20"
+                  >
+                    <path
+                      fillRule="evenodd"
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                      clipRule="evenodd"
+                    />
                   </svg>
                 </div>
-                <span className="text-slate-700">Predictive failure detection</span>
+                <span className="text-slate-700">
+                  Predictive failure detection
+                </span>
               </li>
               <li className="flex items-center gap-3">
                 <div className="w-5 h-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
-                  <svg className="w-3 h-3 text-green-600" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                  <svg
+                    className="w-3 h-3 text-green-600"
+                    fill="currentColor"
+                    viewBox="0 0 20 20"
+                  >
+                    <path
+                      fillRule="evenodd"
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                      clipRule="evenodd"
+                    />
                   </svg>
                 </div>
-                <span className="text-slate-700">Easy integration with existing systems</span>
+                <span className="text-slate-700">
+                  Easy integration with existing systems
+                </span>
               </li>
               <li className="flex items-center gap-3">
                 <div className="w-5 h-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
-                  <svg className="w-3 h-3 text-green-600" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                  <svg
+                    className="w-3 h-3 text-green-600"
+                    fill="currentColor"
+                    viewBox="0 0 20 20"
+                  >
+                    <path
+                      fillRule="evenodd"
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                      clipRule="evenodd"
+                    />
                   </svg>
                 </div>
-                <span className="text-slate-700">30% longer battery life optimization</span>
+                <span className="text-slate-700">
+                  30% longer battery life optimization
+                </span>
               </li>
             </ul>
 
@@ -68,7 +108,10 @@ export default function ProductShowcase() {
               <Button className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-full font-medium">
                 Buy Now - $299
               </Button>
-              <Button variant="outline" className="border-slate-300 text-slate-700 hover:bg-slate-50 px-8 py-3 rounded-full font-medium">
+              <Button
+                variant="outline"
+                className="border-slate-300 text-slate-700 hover:bg-slate-50 px-8 py-3 rounded-full font-medium"
+              >
                 Learn More
               </Button>
             </div>
@@ -90,7 +133,6 @@ export default function ProductShowcase() {
           </div>
         </div>
 
-        {/* Secondary Product */}
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <div className="relative">
@@ -115,34 +157,65 @@ export default function ProductShowcase() {
               BatCha Smart Charger
             </h3>
             <p className="text-lg text-slate-600 mb-6 leading-relaxed">
-              Intelligent charging system that optimizes battery life while delivering the fastest, safest charging experience for your drone fleet.
+              Intelligent charging system that optimizes battery life while
+              delivering the fastest, safest charging experience for your drone
+              fleet.
             </p>
 
-            {/* Key Features */}
             <ul className="space-y-3 mb-8">
               <li className="flex items-center gap-3">
                 <div className="w-5 h-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
-                  <svg className="w-3 h-3 text-green-600" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                  <svg
+                    className="w-3 h-3 text-green-600"
+                    fill="currentColor"
+                    viewBox="0 0 20 20"
+                  >
+                    <path
+                      fillRule="evenodd"
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                      clipRule="evenodd"
+                    />
                   </svg>
                 </div>
-                <span className="text-slate-700">3x faster charging speeds</span>
+                <span className="text-slate-700">
+                  3x faster charging speeds
+                </span>
               </li>
               <li className="flex items-center gap-3">
                 <div className="w-5 h-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
-                  <svg className="w-3 h-3 text-green-600" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                  <svg
+                    className="w-3 h-3 text-green-600"
+                    fill="currentColor"
+                    viewBox="0 0 20 20"
+                  >
+                    <path
+                      fillRule="evenodd"
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                      clipRule="evenodd"
+                    />
                   </svg>
                 </div>
-                <span className="text-slate-700">Advanced thermal management</span>
+                <span className="text-slate-700">
+                  Advanced thermal management
+                </span>
               </li>
               <li className="flex items-center gap-3">
                 <div className="w-5 h-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
-                  <svg className="w-3 h-3 text-green-600" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                  <svg
+                    className="w-3 h-3 text-green-600"
+                    fill="currentColor"
+                    viewBox="0 0 20 20"
+                  >
+                    <path
+                      fillRule="evenodd"
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                      clipRule="evenodd"
+                    />
                   </svg>
                 </div>
-                <span className="text-slate-700">Multi-battery simultaneous charging</span>
+                <span className="text-slate-700">
+                  Multi-battery simultaneous charging
+                </span>
               </li>
             </ul>
 
@@ -150,7 +223,10 @@ export default function ProductShowcase() {
               <Button className="bg-green-600 hover:bg-green-700 text-white px-8 py-3 rounded-full font-medium">
                 Order Now - $199
               </Button>
-              <Button variant="outline" className="border-slate-300 text-slate-700 hover:bg-slate-50 px-8 py-3 rounded-full font-medium">
+              <Button
+                variant="outline"
+                className="border-slate-300 text-slate-700 hover:bg-slate-50 px-8 py-3 rounded-full font-medium"
+              >
                 View Details
               </Button>
             </div>
