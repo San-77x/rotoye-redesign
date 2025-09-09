@@ -15,8 +15,8 @@ export default function ProductShowcase() {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12 items-center mb-20">
-          <div className="order-2 lg:order-1">
+        <div className="grid grid-cols-2 gap-12 items-center mb-20">
+          <div className="order-1">
             <div className="inline-block bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium mb-4">
               🏆 Best Seller
             </div>
@@ -133,7 +133,7 @@ export default function ProductShowcase() {
           </div>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+        <div className="grid grid-cols-2 gap-12 items-center">
           <div>
             <div className="relative">
               <div className="absolute inset-0 bg-gradient-to-br from-green-400/20 to-emerald-600/20 rounded-3xl transform -rotate-3"></div>
