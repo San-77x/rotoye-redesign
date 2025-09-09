@@ -1,4 +1,6 @@
 "use client";
+import { cn } from "@/lib/utils";
+import { ChevronDown } from "lucide-react";
 import { useState } from "react";
 
 export default function FAQ() {
@@ -88,21 +90,12 @@ export default function FAQ() {
                 <span className="text-lg font-semibold text-slate-900 pr-4">
                   {faq.question}
                 </span>
-                <svg
-                  className={`w-5 h-5 text-slate-500 transform transition-transform duration-200 flex-shrink-0 ${
-                    openItem === index ? "rotate-45" : ""
-                  }`}
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth="2"
-                    d="M12 6v6m0 0v6m0-6h6m-6 0H6"
-                  />
-                </svg>
+                <ChevronDown
+                  className={cn(
+                    "w-5 h-5 text-slate-500 transform transition-transform duration-200 flex-shrink-0",
+                    openItem === index ? "rotate-180" : "",
+                  )}
+                />
               </button>
 
               {openItem === index && (
